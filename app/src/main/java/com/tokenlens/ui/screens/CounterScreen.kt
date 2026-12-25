@@ -46,6 +46,7 @@ fun CounterScreen() {
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun CounterMetric(label: String, value: String, modifier: Modifier = Modifier) {
     Card(modifier) {
